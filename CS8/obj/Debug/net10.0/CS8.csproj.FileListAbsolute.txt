@@ -1,0 +1,15 @@
+/Users/rodrigo/Desktop/CSharp/CS8/obj/Debug/net10.0/CS8.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rodrigo/Desktop/CSharp/CS8/obj/Debug/net10.0/CS8.AssemblyInfoInputs.cache
+/Users/rodrigo/Desktop/CSharp/CS8/obj/Debug/net10.0/CS8.AssemblyInfo.cs
+/Users/rodrigo/Desktop/CSharp/CS8/obj/Debug/net10.0/CS8.csproj.CoreCompileInputs.cache
+/Users/rodrigo/Desktop/CSharp/CS8/obj/Debug/net10.0/CS8.sourcelink.json
+/Users/rodrigo/Desktop/CSharp/CS8/bin/Debug/net10.0/CS8
+/Users/rodrigo/Desktop/CSharp/CS8/bin/Debug/net10.0/CS8.deps.json
+/Users/rodrigo/Desktop/CSharp/CS8/bin/Debug/net10.0/CS8.runtimeconfig.json
+/Users/rodrigo/Desktop/CSharp/CS8/bin/Debug/net10.0/CS8.dll
+/Users/rodrigo/Desktop/CSharp/CS8/bin/Debug/net10.0/CS8.pdb
+/Users/rodrigo/Desktop/CSharp/CS8/obj/Debug/net10.0/CS8.dll
+/Users/rodrigo/Desktop/CSharp/CS8/obj/Debug/net10.0/refint/CS8.dll
+/Users/rodrigo/Desktop/CSharp/CS8/obj/Debug/net10.0/CS8.pdb
+/Users/rodrigo/Desktop/CSharp/CS8/obj/Debug/net10.0/CS8.genruntimeconfig.cache
+/Users/rodrigo/Desktop/CSharp/CS8/obj/Debug/net10.0/ref/CS8.dll
